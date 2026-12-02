@@ -11,7 +11,7 @@ public class TestEmployeeComparable {
 		List list = new ArrayList();
 
 		list.add(new Employee(1, "Anand", "BCA"));
-		list.add(new Employee(2, "Anand", "BCA"));
+		list.add(new Employee(2, "Aanand", "BCA"));
 		list.add(new Employee(3, "ankit", "BPT"));
 		list.add(new Employee(4, "choudhary", "BBA"));
 
