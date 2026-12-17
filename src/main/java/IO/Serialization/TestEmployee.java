@@ -11,7 +11,7 @@ public class TestEmployee {
 
 	public static void main(String[] args) throws FileNotFoundException, IOException, ClassNotFoundException {
 
-		Employee e = new Employee(1, "Mehreen");
+		Employee e = new Employee(1, "Anand");
 
 		ObjectOutputStream out = new ObjectOutputStream(new FileOutputStream("D://io//employee.txt"));
 
